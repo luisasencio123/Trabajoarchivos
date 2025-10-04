@@ -1,0 +1,3 @@
+Hoy aprendí cómo manejar archivos en Java.
+Me siento más cómodo usando try-catch para manejar errores.
+Practicar con un código real me ayuda a entender mejor los conceptos.
